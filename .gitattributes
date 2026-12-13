@@ -1,0 +1,4 @@
+*.bat text eol=crlf
+*.html text eol=lf
+*.js text eol=lf
+*.glb binary
